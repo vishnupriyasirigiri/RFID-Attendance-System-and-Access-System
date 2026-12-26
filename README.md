@@ -1,4 +1,4 @@
-# RFID Based Attendance and Access Control System
+# ARM Microcontroller-Based Secure RFID Employee Attendance and Access Management System
 
 ## About the Project
 
@@ -13,9 +13,9 @@ The LPC2129 reads the RFID card information and gets the current date and time f
 ## Hardware Requirements
 
 - LPC2129 ARM7 Microcontroller
-- RFID Reader
+- EM18 RFID Reader
 - RFID Cards
-- RTC Module
+- DS3231 RTC Module
 - UART to USB Converter
 - Connecting Wires
 - Power Supply
